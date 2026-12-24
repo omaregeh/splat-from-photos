@@ -9,7 +9,7 @@ Make a 3D Gaussian splat from photos in Google Colab. No coding and nothing to i
 1. Click the **Open in Colab** badge above and sign in with a Google account.
 2. Go to *Runtime → Change runtime type*, choose **T4 GPU**, and save.
 3. In Step 1, choose a test scene or your own photos.
-4. Click *Runtime → Run all*. Colab warns that the notebook comes from GitHub; choose *Run anyway*.
+4. Click *Runtime → Run all*. Colab warns that the notebook was not written by Google — normal for anything opened from GitHub. Choose *Run anyway*.
 5. Keep the tab open. A `.ply` file downloads at the end.
 6. Drag the file into [superspl.at/editor](https://superspl.at/editor) to view it.
 
@@ -25,9 +25,23 @@ Start with the `bonsai` scene on `quick` to check that everything works.
 
 For your own photos, take 40 to 150 with lots of overlap, on one lens, with nothing moving. JPG, PNG, WebP and iPhone HEIC all work.
 
-## Privacy
+## Is this safe?
 
-The notebook runs in your own Google account. Your photos go to your own Colab session, not to this repository or its owner.
+Colab warns you before running any notebook it did not write itself. You will see that warning
+here, and you would see it on Google DeepMind's own notebooks too. It is not a detection of
+anything in this one — it is there because a notebook is just code and you are trusting the
+author.
+
+- The code runs on a machine rented to **your** Google account. Your photos go to your own
+  Colab session, never to this repository or its owner, and are deleted when the session ends.
+- **Google Drive is not touched unless you ask for it.** With the default settings — a test
+  scene, or photos uploaded from your computer — no Drive popup appears at all. It only asks
+  if you choose a Drive option in Step 1 or tick "save to Drive".
+- If you do mount Drive, clicking Allow gives the notebook access to **all** of your Drive, not
+  one folder. That is how Colab works for every notebook. Prefer the upload option if that
+  bothers you; it does the same job.
+- Every cell is readable before you run it. The only things it contacts are Google's dataset
+  server, the Ubuntu and Python package archives, and your own Drive if you picked it.
 
 ## Credits
 
